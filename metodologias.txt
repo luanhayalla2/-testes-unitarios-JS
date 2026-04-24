@@ -1,0 +1,24 @@
+METODOLOGIAS DE TESTE E DESENVOLVIMENTO
+=====================================
+
+1. TDD (Test-Driven Development)
+   - Ciclo: Red -> Green -> Refactor
+   - Escreva o teste antes do código.
+   - O código deve ser escrito apenas para passar no teste.
+
+2. BDD (Behavior-Driven Development)
+   - Foco no comportamento do usuário.
+   - Linguagem Gherkin (Given/When/Then).
+   - "Dado que estou na página X, quando clico no botão Y, então deve acontecer Z".
+
+3. PIRÂMIDE DE TESTES
+   - Unitários (Base): Rápidos, baratos, em grande quantidade.
+   - Integração (Meio): Testam a comunicação entre partes do sistema.
+   - E2E / End-to-End (Topo): Testam o fluxo completo do usuário. Lentos e caros.
+
+4. BOAS PRÁTICAS (F.I.R.S.T)
+   - Fast: Testes devem ser rápidos.
+   - Independent: Um teste não deve depender de outro.
+   - Repeatable: Deve dar o mesmo resultado em qualquer ambiente.
+   - Self-validating: O teste deve dizer se passou ou falhou (sem inspeção manual).
+   - Timely: Devem ser escritos no momento certo (preferencialmente antes ou junto com o código).
